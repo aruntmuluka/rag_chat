@@ -1,0 +1,24 @@
+[project]
+name = "raun-chat"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ArunTeja Muluka", email = "arunteja.muluka@realpage.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=3.63.0",
+    "pinecone>=10.3.0",
+    "psycopg[binary]>=3.3.9",
+    "pypdf>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+raun-chat = "raun_chat:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
